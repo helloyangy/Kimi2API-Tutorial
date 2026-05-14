@@ -4,6 +4,8 @@
 
 ![kimi2api](./_resources/6ba4f6aaa7bdace0d5d4f24ec537b81c.png)
 
+项目地址：https://github.com/chopper1026/kimi2api
+
 ## 特性
 
 - OpenAI 兼容 API 格式，可直接对接各类客户端
